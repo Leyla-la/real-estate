@@ -1,5 +1,0 @@
-{
-  "/_not-found/page": "app/_not-found/page.js",
-  "/(nondashboard)/search/page": "app/(nondashboard)/search/page.js",
-  "/(dashboard)/tenants/favorites/page": "app/(dashboard)/tenants/favorites/page.js"
-}
